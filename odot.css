@@ -1,0 +1,150 @@
+body{
+    padding: 0;
+    margin-right: 0;
+    text-align: center;
+    height: 100%;
+    width: 100%;
+    background-color:white;
+    direction: rtl;
+
+}
+*{
+    padding: 0;
+}
+header{
+    height: 15vh;
+    flex-basis: 100%;
+    justify-content: space-between;
+    display: flex;
+
+}
+div{
+    display: flex;
+    flex-wrap: wrap;
+    flex-basis: 100%;
+}
+nav{
+    justify-content: end;
+    flex-wrap: wrap;
+    height: 10vh;
+    flex-basis: 100%;
+
+    
+}
+.logo{
+height: 300px;
+flex-basis: 300px;
+align-self: flex-start;
+}
+.link{
+    text-decoration: none;
+    padding: 60px;
+    flex-direction: row;
+    font-size: 20px;
+    font-family: cursive;
+    font-style: unset;
+    color: rosybrown;
+    margin-right: 200px;
+    padding: 20px;
+}
+article{
+    justify-content: space-evenly;
+    justify-items: center;
+    justify-self: center;
+    margin-left: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    height: 40vh;
+    flex-basis:100%
+}
+aside{
+    display: flex;
+    flex-wrap: wrap;
+    height: 180vh;
+    flex-basis: 100%;
+    justify-content: space-evenly;
+    background-color: rgb(235, 195, 195);
+
+}
+footer{
+    direction: ltr;
+    height: 5vh;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgb(11, 10, 10);
+    flex-basis: 100%;
+    height: 8vh;
+    align-items:flex-end;
+    margin-bottom: 3px;
+
+    
+
+}
+#name{
+    font-size: xx-large;
+    color: rosybrown;
+    text-align: center;
+
+}
+#about{
+    font-size: x-large;
+    color: rgb(30, 7, 7);
+    text-align: center;
+}
+#text{
+    font-size: x-large;
+    color: rosybrown;
+    text-align: center;
+    margin-bottom: 30px;
+}
+section{
+    flex-wrap: wrap;
+    text-align: center
+}
+.odot{
+    margin-left: 100px;
+
+}
+.face{
+    height: 323px;
+
+}
+.project{
+    flex-wrap: wrap;
+    flex-basis: 100%;
+    flex-direction: row;
+    align-self: flex-end;
+}
+.p{
+    height: 300px;
+    width: 300px;
+    margin-bottom: 5px;
+}
+#r{
+    height: 30vh;
+    display: flex;
+    flex-wrap: wrap;
+    flex-basis: 100%;
+}
+#n{
+    color: rgb(1, 18, 2);
+    font-size: 50px;
+    font-family: 'Courier New', Courier, monospace;
+    margin-top: 80px;
+}
+.label{
+    direction: rtl;
+    color: rosybrown;
+    flex-direction: row;
+    font-size: 15px;
+    font-family: cursive;
+    font-style: unset;
+    padding: 20px;
+    margin-left: 10px;
+}
+.text{
+    font-size:  x-large;
+    font-family: unset;
+    color: rgb(1, 37, 1);
+}
+
